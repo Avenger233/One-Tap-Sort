@@ -1,0 +1,16 @@
+# Gradle
+.gradle/
+**/build/
+**/run/
+
+# IDEs and local tooling
+.idea/
+.vscode/
+*.iml
+
+# Generated local source archive
+OneKeySort-1.21.1-source.zip
+
+# OS files
+.DS_Store
+Thumbs.db

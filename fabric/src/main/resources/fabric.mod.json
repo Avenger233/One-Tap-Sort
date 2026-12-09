@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "sortkey",
+  "version": "${version}",
+  "name": "SortKey",
+  "description": "Sort the active player inventory or compatible container with a configurable key (default R).",
+  "authors": ["SortKey contributors"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.sortkey.fabric.SortKeyClient"],
+    "modmenu": ["com.example.sortkey.fabric.SortKeyModMenu"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

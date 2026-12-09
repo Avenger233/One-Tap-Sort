@@ -1,0 +1,11 @@
+{
+  "key.sortkey.sort_inventory": "整理容器",
+  "key.sortkey.open_config": "排序配置",
+  "category.sortkey.controls": "一键整理",
+  "screen.sortkey.config.title": "一键整理配置",
+  "screen.sortkey.config.mode": "排序方式：%s",
+  "sortkey.mode.name": "名称升序",
+  "sortkey.mode.name_desc": "名称降序",
+  "sortkey.mode.item_id": "物品 ID",
+  "sortkey.mode.count": "堆叠数量"
+}

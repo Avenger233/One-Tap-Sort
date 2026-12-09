@@ -1,0 +1,33 @@
+plugins {
+    id 'net.neoforged.moddev' version '2.0.44-beta'
+}
+
+base { archivesName = 'sortkey-neoforge-1.21.1' }
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+
+sourceSets.main.java.srcDir rootProject.file('common/src/main/java')
+
+neoForge {
+    version = '21.1.80'
+    runs {
+        client { client() }
+    }
+    mods {
+        sortkey { sourceSet sourceSets.main }
+    }
+}
+
+def generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {
+    def replacements = [mod_version: project.version]
+    inputs.properties replacements
+    expand replacements
+    from 'src/main/templates'
+    into layout.buildDirectory.dir('generated/sources/modMetadata')
+}
+
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata

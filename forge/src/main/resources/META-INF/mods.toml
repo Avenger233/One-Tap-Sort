@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[52,)"
+license="MIT"
+
+[[mods]]
+modId="sortkey"
+version="${version}"
+displayName="SortKey"
+authors="SortKey contributors"
+description='''Sort the active player inventory or compatible container with the configurable R key.'''
+
+[[dependencies.sortkey]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.sortkey]]
+modId="forge"
+mandatory=true
+versionRange="[52,)"
+ordering="NONE"
+side="CLIENT"
