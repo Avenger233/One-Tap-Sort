@@ -1,6 +1,6 @@
-# SortKey — Minecraft 1.21.1
+# One-Tap Sort — Minecraft 1.21.1
 
-A small, client-side inventory organizer with three separately built loader editions: Fabric, Forge, and NeoForge. The default trigger is **R** and can be rebound in **Options → Controls → SortKey**.
+A lightweight, client-side inventory organizer with Fabric, Forge, and NeoForge editions. Press **R** to sort; press **O** or use the Mod Menu Configure button to change sort settings.
 
 ## What it sorts
 
@@ -12,7 +12,7 @@ A small, client-side inventory organizer with three separately built loader edit
 
 ## Sorting options
 
-Open the in-game sorting settings with **O**, or use the **Configure** button on SortKey in Mod Menu (when Mod Menu is installed). The screen cycles through the four sort modes and saves immediately. The game-directory file `config/sortkey.properties` is also available for manual editing.
+Open the in-game One-Tap Sort settings with **O**, or use the **Configure** button on One-Tap Sort in Mod Menu (when Mod Menu is installed).
 
 Modes are `name`, `name_desc`, `item_id`, and `count`: ascending display name (default), descending display name, ascending item ID, or larger stacks first. The file is re-read each time you press **R**, so no restart is needed.
 

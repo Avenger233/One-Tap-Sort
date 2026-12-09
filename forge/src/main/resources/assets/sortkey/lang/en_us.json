@@ -1,8 +1,8 @@
 {
   "key.sortkey.sort_inventory": "Sort container",
   "key.sortkey.open_config": "Sorting settings",
-  "category.sortkey.controls": "SortKey",
-  "screen.sortkey.config.title": "SortKey Settings",
+  "category.sortkey.controls": "One-Tap Sort",
+  "screen.sortkey.config.title": "One-Tap Sort Settings",
   "screen.sortkey.config.mode": "Sort order: %s",
   "sortkey.mode.name": "Name (A–Z)",
   "sortkey.mode.name_desc": "Name (Z–A)",

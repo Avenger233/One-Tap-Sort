@@ -5,9 +5,9 @@ license="MIT"
 [[mods]]
 modId="sortkey"
 version="${mod_version}"
-displayName="SortKey"
-authors="SortKey contributors"
-description='''Sort the active player inventory or compatible container with the configurable R key.'''
+displayName="One-Tap Sort"
+authors="Avenger233"
+description='''One-tap inventory sorting for Minecraft.'''
 
 [[dependencies.sortkey]]
 modId="minecraft"
